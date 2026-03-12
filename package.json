@@ -1,0 +1,70 @@
+{
+  "name": "allow2-service",
+  "version": "2.0.0-alpha.1",
+  "description": "Allow2 Parental Freedom Service SDK for Node.js — server-side integration for websites and web applications",
+  "main": "src/Allow2Client.js",
+  "exports": {
+    ".": "./src/Allow2Client.js",
+    "./OAuth2Manager": "./src/OAuth2Manager.js",
+    "./PermissionChecker": "./src/PermissionChecker.js",
+    "./RequestManager": "./src/RequestManager.js",
+    "./VoiceCode": "./src/VoiceCode.js",
+    "./FeedbackManager": "./src/FeedbackManager.js",
+    "./HttpClient": "./src/HttpClient.js",
+    "./HttpResponse": "./src/HttpResponse.js",
+    "./TokenStorageInterface": "./src/TokenStorageInterface.js",
+    "./CacheInterface": "./src/CacheInterface.js",
+    "./models/CheckResult": "./src/models/CheckResult.js",
+    "./models/Activity": "./src/models/Activity.js",
+    "./models/DayType": "./src/models/DayType.js",
+    "./models/OAuthTokens": "./src/models/OAuthTokens.js",
+    "./models/RequestResult": "./src/models/RequestResult.js",
+    "./models/RequestType": "./src/models/RequestType.js",
+    "./models/FeedbackCategory": "./src/models/FeedbackCategory.js",
+    "./models/VoiceCodePair": "./src/models/VoiceCodePair.js",
+    "./exceptions/Allow2Error": "./src/exceptions/Allow2Error.js",
+    "./exceptions/ApiError": "./src/exceptions/ApiError.js",
+    "./exceptions/TokenExpiredError": "./src/exceptions/TokenExpiredError.js",
+    "./exceptions/UnpairedError": "./src/exceptions/UnpairedError.js",
+    "./storage/FileTokenStorage": "./src/storage/FileTokenStorage.js",
+    "./storage/MemoryTokenStorage": "./src/storage/MemoryTokenStorage.js",
+    "./cache/FileCache": "./src/cache/FileCache.js",
+    "./cache/MemoryCache": "./src/cache/MemoryCache.js"
+  },
+  "keywords": [
+    "allow2",
+    "parental freedom",
+    "parental",
+    "freedom",
+    "time limits",
+    "quotas",
+    "screen time",
+    "oauth2",
+    "service api"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Allow2 Pty Ltd",
+    "email": "ceo@allow2.com",
+    "url": "https://www.allow2.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Allow2/Allow2node-service.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Allow2/Allow2node-service/issues"
+  },
+  "homepage": "https://developer.allow2.com",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/**/*.test.js"
+  },
+  "files": [
+    "src/",
+    "LICENSE",
+    "README.md"
+  ]
+}
