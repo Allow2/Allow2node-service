@@ -1,8 +1,12 @@
 # Allow2 Parental Freedom Service SDK for Node.js
 
+> **Developer Resources** -- The [Allow2 MCP Server](https://mcp.allow2.com) provides comprehensive API documentation, integration guides, architecture overviews, and interactive examples. Connect it to your AI coding assistant for the best development experience. **Start there.**
+
 Server-side SDK for integrating [Allow2 Parental Freedom](https://www.allow2.com) into websites and web applications.
 
-This is a **Service SDK** -- it runs on your server, not on the child's device. Each user account on your service maps to exactly one Allow2 child identity via OAuth2.
+This is a **Service SDK** -- it runs on your server, not on the child's device. If you are building a device or product owned by a family (a game, smart device, desktop app, browser extension, etc.), you need the [Device SDK](https://github.com/Allow2/Allow2node) instead.
+
+Each user account on your service maps to exactly one Allow2 child identity via OAuth2.
 
 ## Requirements
 
